@@ -1,5 +1,11 @@
 # Winter Nocturne
 
+Winter Nocturne 是一个可在浏览器中探索的互动圣诞场景。在冬夜里欣赏圣诞树、角色动画、冰晶与烟花；轻点画面推进场景，也可以自由调整视角。
+
+**在线体验：** [https://t1mesx.github.io/winter-nocturne/](https://t1mesx.github.io/winter-nocturne/)
+
+## 使用方法
+
 解压后在浏览器打开 index.html。发布到 GitHub Pages 时，把这些文件放在发布目录的第一层。
 
 - 轻点任意处，依次看她跑到猫咪身边、冰晶沿枝头绽开、烟花下浮现短笺。树一直都在。想从头看，按 0 复位。
