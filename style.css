@@ -1,0 +1,10 @@
+html:has(#nocturne-25.full-window),body:has(#nocturne-25.full-window){background:#060b10;margin:0;padding:0}
+#nocturne-25{background:#060b10;color:#fff1d6;box-sizing:border-box;position:relative;margin:0;width:100%;height:auto;aspect-ratio:10 / 11;max-height:760px;min-height:330px;overflow:hidden;isolation:isolate;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+#nocturne-25.full-window{height:100vh;height:100dvh;max-height:none;min-height:1px;aspect-ratio:auto}
+#nocturne-25 canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#nocturne-25 canvas:active{cursor:grabbing}
+#nocturne-25 aside{box-sizing:border-box;position:absolute;z-index:2;top:91%;left:50%;width:90%;margin:0;padding:0;opacity:0;pointer-events:none;transform:translate(-50%,-50%);text-align:center;color:#fff2d1;text-shadow:0 1px 14px #060b10,0 0 32px #060b10,0 0 70px #060b10;font:400 clamp(14px,2.6vmin,23px)/1.68 "Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;letter-spacing:.17em}
+#nocturne-25 aside p,#nocturne-25 aside em{overflow-wrap:anywhere}
+#nocturne-25 aside p{margin:.05em 0;font:inherit;color:inherit;line-height:inherit}
+#nocturne-25 aside em{display:block;margin-top:.31em;font:italic .8em/1.5 Baskerville,"Times New Roman",serif;letter-spacing:.05em;color:#d5ae73}
+@media(max-height:400px){#nocturne-25 aside{line-height:1.51}}
