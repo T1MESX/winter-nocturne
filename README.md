@@ -1,15 +1,23 @@
-# Winter Nocturne
+# Winter Nocturne · 冬夜微光
 
-Winter Nocturne 是一个可在浏览器中探索的互动圣诞场景。在冬夜里欣赏圣诞树、角色动画、冰晶与烟花；轻点画面推进场景，也可以自由调整视角。
+在雪夜中由星尘凝聚而成的互动圣诞树。伴着八音盒、闪烁的星光与层层水纹，探索树下的小小惊喜。
 
 **在线体验：** [https://t1mesx.github.io/winter-nocturne/](https://t1mesx.github.io/winter-nocturne/)
 
+**自定义编辑器：** [https://t1mesx.github.io/winter-nocturne/editor.html](https://t1mesx.github.io/winter-nocturne/editor.html)
+
 ## 使用方法
 
-解压后在浏览器打开 index.html。发布到 GitHub Pages 时，把这些文件放在发布目录的第一层。
+- 等待开场的旋转与凝聚动画。
+- 轻点树或空白处，依次触发相见、冰晶与铃铛、烟花与祝福。默认祝福为 Merry Christmas。
+- 轻点礼盒、五角星和相聚后的角色，探索其他彩蛋。
+- 左右拖动旋转，向下拖动俯视。双指或滚轮缩放；长按摆件后拖动可移动它，按住 Option 或 Alt 拖动可独立旋转。
+- 第一次触碰后开始播放音乐。按 M 静音或恢复，按 0 重置并重播开场，按回车触发彩蛋。
 
-- 轻点任意处，依次看她跑到猫咪身边、冰晶沿枝头绽开、烟花下浮现短笺。树一直都在。想从头看，按 0 复位。
-- 左右拖动旋转，向下拖动俯视。双指或滚轮缩放。长按摆件后拖动，可单独移动。按住 Option 或 Alt 拖动摆件可旋转它。
-- 按 0 复位，按 M 开关八音盒，按回车播放彩蛋。
+## 自定义与发布
 
-要换短笺、配色或声音，只需修改 config.js。theme 可以是 gold、ice 或 rose。短笺建议用一两行短句，signature 可以留空。volume 取值为 0 至 1。preview 保持为 0。页面上的文字和源代码都能被访问者查看。作品不联网，不收集数据。
+编辑器支持四套配色、独立调色、开场模式、速度、运镜、雪量、水纹、泛光、三首配乐、音效、短笺与落款。导出单页即可离线欣赏，或将发布包的内容部署在静态网站。
+
+在本仓库中可直接修改 `config.js` 设定在线版本的默认颜色、文字、动画和声音。`index.html` 为作品入口，`scene.js` 为场景及交互实现，`style.css` 为页面样式，`editor.html` 为独立编辑器。作品不收集数据，也不依赖外部运行时资源。
+
+视觉灵感参考 [Galaxy Christmas Tree](https://github.com/zwxll/galaxy-christmas-tree)。
